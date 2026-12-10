@@ -1,0 +1,35 @@
+[project]
+name = "stealth-browser-mcp"
+version = "0.1.0"
+description = "MCP server that lets an agent drive the real installed Edge, Chrome or Brave through Patchright and hands bot challenges to the human"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Emirhan Bahçacı" }]
+requires-python = ">=3.11"
+dependencies = [
+    "mcp==2.3.0",
+    "patchright==1.64.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/parttimegod/stealth-browser-mcp"
+Repository = "https://github.com/parttimegod/stealth-browser-mcp"
+
+[project.scripts]
+stealth-browser-mcp = "stealth_browser_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["stealth_browser_mcp"]
+
+[tool.pytest.ini_options]
+# tests/e2e.py drives real browsers against live sites. Run it by hand, never through pytest.
+testpaths = ["tests"]
+python_files = ["test_*.py"]

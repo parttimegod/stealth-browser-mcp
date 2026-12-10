@@ -1,0 +1,50 @@
+{
+ "dabi": {
+  "isBot": false,
+  "true_signals": []
+ },
+ "sannysoft": {
+  "bad_rows": []
+ },
+ "creepjs": {
+  "like_headless": 31,
+  "headless": 0,
+  "stealth": 0
+ },
+ "browserscan": {
+  "snippet": "Test Results: | Normal | Webdriver | User-Agent | CDP | Navigator | Browser bot detection guide |  | BrowserScan detects automated activities on scripts or browsers. It analyze"
+ },
+ "pixelscan": {
+  "lines": [
+   "Bot Verification",
+   "Bot Verification",
+   "We compared 11 antidetect browsers by price, proxies, cloud phones, automation and user ratings.",
+   "We compared 11 antidetect browsers by price, proxies, cloud phones, automation and user ratings.",
+   "We compared 11 antidetect browsers by price, proxies, cloud phones, automation and user ratings.",
+   "We compared 11 antidetect browsers by price, proxies, cloud phones, automation and user ratings.",
+   "GeeLark is the first antidetect phone that allows you to remotely control Android phones—perfect for managing and automa",
+   "GeeLark is the first antidetect phone that allows you to remotely control Android phones—perfect for managing and automa",
+   "GeeLark is the first antidetect phone that allows you to remotely control Android phones—perfect for managing and automa",
+   "Pixelscan is an all-in-one multichecker that combines fingerprint analysis, IP and proxy checks, DNS leak detection, bot",
+   "Bot checker - Detects headless browsers and automation traces",
+   "Bot Checker"
+  ]
+ },
+ "fpcom": {
+  "lines": [
+   "Bot detection_",
+   "Bot attacks evolved.",
+   "Expose if automated visitors are good bots, bad bots, or AI agents.",
+   "Get started with bot detection",
+   "Browser bot detection and additional Smart Signals are available with Fingerprint Pro Plus and Enterprise.",
+   "\"bot\": \"not_detected\",",
+   "\"url\": \"https://fingerprint.com/products/bot-detection/\",",
+   "\"Good\" if the bot is a search engine or friendly crawler",
+   "\"Bad\" if the bot is an automated tool or virtual machine",
+   "\"Not Detected\" if the visitor is not considered a bot",
+   "Developer–friendly bot detection",
+   "Stop advanced bots with Fingerprint"
+  ]
+ },
+ "_seconds": 76
+}

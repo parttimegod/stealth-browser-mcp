@@ -1,0 +1,25 @@
+{
+ "dabi": {
+  "isBot": true,
+  "true_signals": [
+   "hasBotUserAgent",
+   "hasInconsistentWorkerValues"
+  ]
+ },
+ "sannysoft": {
+  "bad_rows": [
+   "User Agent\n(Old) = Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+   "HEADCHR_UA = FAIL",
+   "CHR_MEMORY = FAIL"
+  ]
+ },
+ "creepjs": {
+  "like_headless": 31,
+  "headless": 67,
+  "stealth": 0
+ },
+ "browserscan": {
+  "snippet": "Test Results: | Robot | Webdriver | User-Agent | CDP | Navigator | Browser bot detection guide |  | BrowserScan detects automated activities on scripts or browsers. It analyzes"
+ },
+ "_seconds": 45
+}

@@ -1,0 +1,20 @@
+{
+ "dabi": {
+  "isBot": true,
+  "true_signals": [
+   "hasInconsistentWorkerValues"
+  ]
+ },
+ "sannysoft": {
+  "bad_rows": []
+ },
+ "creepjs": {
+  "like_headless": 25,
+  "headless": 0,
+  "stealth": 0
+ },
+ "browserscan": {
+  "snippet": "Test Results: | Normal | Webdriver | User-Agent | CDP | Navigator | Browser bot detection guide |  | BrowserScan detects automated activities on scripts or browsers. It analyze"
+ },
+ "_seconds": 47
+}
